@@ -3,6 +3,22 @@
     <changelog>
         <element>pkg_devartbusiness</element>
         <type>package</type>
+        <version>1.2.5</version>
+
+        <fix>
+            <item>Wrong or missing SEF alias with a valid business/category id now triggers one 301 to the canonical id-alias URL (Joomla Router::setTainted); unknown ids remain 404</item>
+        </fix>
+
+        <note>
+            <item>Safe update from 1.2.4 using the full pkg_devartbusiness package</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Requires System - SEF plugin enabled for the 301 redirect</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartbusiness</element>
+        <type>package</type>
         <version>1.2.4</version>
 
         <fix>

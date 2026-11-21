@@ -3,6 +3,41 @@
 All notable changes to this repository are documented here. Verified Joomla
 runtime QA is recorded in `PROJECT_STATUS.md` after VPS confirmation.
 
+## 1.2.5
+
+- Wrong or missing SEF alias with a valid business or category id now
+  triggers one HTTP 301 to the canonical `{id}-{alias}` URL (Joomla
+  `Router::setTainted()` + System SEF), matching DevArt Events. Unknown
+  ids stay 404. Requires System - SEF enabled.
+
+## 1.2.4
+
+- Business detail links no longer bind to a taxonomy-scoped businesses
+  menu via `Route::_()` (e.g. `/catalogue/tourism-accommodation/{id}-alias`
+  after search). They use the unrestricted/categories canonical base
+  (issue #3 follow-up). Module business/category links use RouteHelper.
+
+## 1.2.3
+
+- Prefer a dedicated One category businesses menu URL for in-component
+  category links when one exists (SEO: avoid duplicate `/category/{id}` vs
+  menu path for the same category).
+
+## 1.2.2
+
+- Fix catalogue category links and filter form picking a taxonomy-scoped
+  businesses menu (e.g. one category) as the SEF Itemid, which prefixed every
+  URL with that menu alias and broke other categories (GitHub issue #3).
+
+## 1.2.1
+
+- Fix module single-category (and related embedded subquery) SQL bind mismatch causing HTTP 500 `ArgumentCountError`.
+- Fix module map loading label: use `MOD_DEVARTBUSINESS_LIST_MAP_LOADING` so
+  homepage maps no longer flash the raw `COM_DEVARTBUSINESS_LIST_MAP_LOADING` key.
+- Complete language support for all 15 claimed locales (fill English stubs,
+  especially Greek site/admin), with an intentional allowlist for brands/cognates
+  and `scripts/i18n_apply_gap_translations.py` + audit.
+
 ## 1.2.0
 
 ### DevArt Comments on business pages

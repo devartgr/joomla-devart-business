@@ -6,7 +6,7 @@ and high-traffic websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.4-orange)
+![Release](https://img.shields.io/badge/Version-1.2.5-orange)
 ![License](https://img.shields.io/badge/License-GPL--2.0%2B-red)
 
 ---
@@ -294,9 +294,15 @@ Optional integration:
 
 ## Current Version
 
-1.2.4
+1.2.5
 
 ---
+
+## What's New in 1.2.5
+
+- Wrong or missing SEF alias with a valid business/category id → one 301
+  to the canonical id-alias URL (System SEF + `Router::setTainted`);
+  unknown ids remain 404
 
 ## What's New in 1.2.4
 
