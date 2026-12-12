@@ -3,6 +3,28 @@
     <changelog>
         <element>pkg_devartbusiness</element>
         <type>package</type>
+        <version>1.2.6</version>
+
+        <addition>
+            <item>DevArt Rating on business detail pages via the included plugin plg_content_devartbusinessrating (optional; install com_devartrating and turn on Rating Settings → Enable Business)</item>
+        </addition>
+
+        <fix>
+            <item>Business image replace no longer unlinks a path still referenced via image, logo, or gallery (normalises Media Manager #joomlaImage suffixes); post-commit cleanup failures are logged and do not undo the save</item>
+            <item>Permanent bulk delete isolates post-delete host-plugin notify failures per business (logged) so remaining cleanups still run</item>
+            <item>Rating host plugin languages use pt-PT; localized XML descriptions; Greek wording fix for business detail</item>
+        </fix>
+
+        <note>
+            <item>Safe update from 1.2.5 using the full pkg_devartbusiness package</item>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Requires com_devartrating 1.0.31+ with Enable Business On for stars; soft-fail if Rating is absent</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartbusiness</element>
+        <type>package</type>
         <version>1.2.5</version>
 
         <fix>

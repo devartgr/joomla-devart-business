@@ -6,12 +6,12 @@
         <element>pkg_devartbusiness</element>
         <type>package</type>
         <client>site</client>
-        <version>1.2.5</version>
+        <version>1.2.6</version>
         <infourl title="DevArt Business">https://github.com/devartgr/joomla-devart-business</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-business/releases/download/v1.2.5/pkg_devartbusiness_v1.2.5.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-business/releases/download/v1.2.6/pkg_devartbusiness_v1.2.6.zip</downloadurl>
         </downloads>
-        <sha256>3066cb534ee5a8b770134526065ab8cadfef1bd3f0a564f74562725fb2206f4a</sha256>
+        <sha256>da3b4fc837ace2147d761dcb718132a3e5c6fc63c998c7a22cee86b2f84a6fd4</sha256>
         <tags>
             <tag>stable</tag>
         </tags>

@@ -6,7 +6,7 @@ and high-traffic websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.5-orange)
+![Release](https://img.shields.io/badge/Version-1.2.6-orange)
 ![License](https://img.shields.io/badge/License-GPL--2.0%2B-red)
 
 ---
@@ -187,6 +187,8 @@ This package installs:
 - `mod_devartbusiness`
 - `plg_content_devartbusinesscomments` (thin Comments host; soft-depends on
   `com_devartcomments` 1.0.82+)
+- `plg_content_devartbusinessrating` (thin Rating host; soft-depends on
+  `com_devartrating` 1.0.31+)
 
 ---
 
@@ -294,9 +296,17 @@ Optional integration:
 
 ## Current Version
 
-1.2.5
+1.2.6
 
 ---
+
+## What's New in 1.2.6
+
+- DevArt Rating on business detail via thin host plugin
+  `plg_content_devartbusinessrating` (optional; `com_devartrating` +
+  Enable Business On)
+- Safer business image replace (shared path / Media Manager aware) and
+  per-item post-delete cleanup notifications for Comments/Rating hosts
 
 ## What's New in 1.2.5
 

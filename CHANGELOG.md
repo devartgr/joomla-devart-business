@@ -3,6 +3,21 @@
 All notable changes to this repository are documented here. Verified Joomla
 runtime QA is recorded in `PROJECT_STATUS.md` after VPS confirmation.
 
+## 1.2.6
+
+- DevArt Rating on business detail via included thin host plugin
+  `plg_content_devartbusinessrating` (optional; requires `com_devartrating`
+  with Rating Settings → Enable Business On). Soft-fail if Rating is absent.
+  Permanent business delete notifies Rating cleanup when Rating is present.
+- Rating host languages: `pt-PT` (not `pt-BR`); localized plugin name /
+  XML description across claimed locales; Greek wording fix.
+- Replacing a business image no longer deletes the previous file when image,
+  logo, or gallery still references the same filesystem path (normalises
+  Media Manager `#joomlaImage://…` suffixes). Post-commit cleanup failures
+  are logged and never roll back the saved business or remove the new image.
+- Permanent bulk delete notifies Comments/Rating cleanup per business so one
+  plugin exception cannot skip the remaining ids (logged as warning).
+
 ## 1.2.5
 
 - Wrong or missing SEF alias with a valid business or category id now
