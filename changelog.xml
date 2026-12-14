@@ -3,6 +3,22 @@
     <changelog>
         <element>pkg_devartbusiness</element>
         <type>package</type>
+        <version>1.2.7</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository renamed: first-party URLs now use devartgr/devart-business</item>
+            <item>Administrator dashboard hub cards for GitHub, JED, and Demo</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Safe update from 1.2.6 using the full pkg_devartbusiness package only</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartbusiness</element>
+        <type>package</type>
         <version>1.2.6</version>
 
         <addition>

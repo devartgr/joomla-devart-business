@@ -1,4 +1,4 @@
-# DevArt Business for Joomla
+# DevArt Business
 
 Modern business directory package for Joomla 6, designed for companies,
 municipalities, organizations, associations, tourism portals, local directories,
@@ -6,8 +6,8 @@ and high-traffic websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.6-orange)
-![License](https://img.shields.io/badge/License-GPL--2.0%2B-red)
+![Release](https://img.shields.io/badge/Version-1.2.7-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0%2B-red)
 
 ---
 
@@ -168,11 +168,11 @@ Supports Joomla native package updates via GitHub.
 
 Update server:
 
-https://raw.githubusercontent.com/devartgr/joomla-devart-business/main/update.xml
+https://raw.githubusercontent.com/devartgr/devart-business/main/update.xml
 
 Changelog:
 
-https://raw.githubusercontent.com/devartgr/joomla-devart-business/main/changelog.xml
+https://raw.githubusercontent.com/devartgr/devart-business/main/changelog.xml
 
 Install and update with the **package ZIP** (`pkg_devartbusiness`). Component and
 module always update together through the package.
@@ -296,9 +296,16 @@ Optional integration:
 
 ## Current Version
 
-1.2.6
+1.2.7
 
 ---
+
+## What's New in 1.2.7
+
+- First-party code licensed under GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Full GPL-3.0 license text shipped in the package and every inner extension ZIP
+- GitHub repository renamed to `devartgr/devart-business`
+- Administrator dashboard hub cards for GitHub, JED, and Demo
 
 ## What's New in 1.2.6
 
@@ -384,13 +391,13 @@ https://devart.gr
 
 GitHub repository:
 
-https://github.com/devartgr/joomla-devart-business
+https://github.com/devartgr/devart-business
 
 ---
 
 ## License
 
-GNU General Public License version 2 or later (GPL-2.0-or-later)
+GNU General Public License version 3 or later (GPL-3.0-or-later)
 
 ---
 
@@ -423,3 +430,6 @@ php scripts/build.php
 ```
 
 Manual QA template: `qa/checklist.md`
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.

@@ -3,6 +3,13 @@
 All notable changes to this repository are documented here. Verified Joomla
 runtime QA is recorded in `PROJECT_STATUS.md` after VPS confirmation.
 
+## 1.2.7 — 2026-12-14
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every inner extension ZIP
+- GitHub repository renamed: first-party URLs now use `devartgr/devart-business`
+- Administrator dashboard hub cards for GitHub, JED, and Demo
+
 ## 1.2.6
 
 - DevArt Rating on business detail via included thin host plugin
