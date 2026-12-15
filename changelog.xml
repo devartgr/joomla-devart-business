@@ -3,6 +3,22 @@
     <changelog>
         <element>pkg_devartbusiness</element>
         <type>package</type>
+        <version>1.2.8</version>
+        <fix>
+            <item>Guest listing and detail no longer HTTP 500 when query params are arrays (search, location, limit, limitstart, ids)</item>
+            <item>CSV Tools import/export pass explicit escape parameter for PHP 8.4+</item>
+            <item>Image alt text is no longer double-escaped through HTMLHelper::image; visible titles remain htmlspecialchars-escaped</item>
+            <item>List limit/limitstart/start Input rewrite only when the request value is an array or object</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Safe update from 1.2.7 using the full pkg_devartbusiness package only</item>
+        </note>
+    </changelog>
+
+    <changelog>
+        <element>pkg_devartbusiness</element>
+        <type>package</type>
         <version>1.2.7</version>
         <change>
             <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>

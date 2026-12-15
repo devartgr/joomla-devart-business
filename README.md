@@ -6,7 +6,7 @@ and high-traffic websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.7-orange)
+![Release](https://img.shields.io/badge/Version-1.2.8-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0%2B-red)
 
 ---
@@ -296,9 +296,17 @@ Optional integration:
 
 ## Current Version
 
-1.2.7
+1.2.8
 
 ---
+
+## What's New in 1.2.8
+
+- Guest-safe listing/detail request params (array query values no longer HTTP 500)
+- CSV import/export sets explicit PHP `$escape` (PHP 8.4+ deprecation quiet)
+- Image `alt` no longer double-escaped through `HTMLHelper::image`; visible
+  titles remain `htmlspecialchars`-escaped
+- List `limit`/`limitstart`/`start` Input rewrite only for array/object payloads
 
 ## What's New in 1.2.7
 

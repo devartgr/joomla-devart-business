@@ -3,6 +3,15 @@
 All notable changes to this repository are documented here. Verified Joomla
 runtime QA is recorded in `PROJECT_STATUS.md` after VPS confirmation.
 
+## 1.2.8 — 2026-12-15
+
+- Guest HTTP 500 fixed for array query params on listing and detail (KDB-01)
+- CSV Tools import/export pass explicit `escape: ''` (KDB-04)
+- Frontend/module image `alt` no longer double-escaped (KDB-02); visible
+  titles keep `htmlspecialchars` (regression fix after accidental strip)
+- List request Input rewrite for `limit`/`limitstart`/`start` only when the
+  value is an array/object (avoids forcing global list limit on normal requests)
+
 ## 1.2.7 — 2026-12-14
 
 - Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
